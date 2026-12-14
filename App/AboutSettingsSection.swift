@@ -90,7 +90,7 @@ struct AboutExternalLink: Identifiable {
     ]
 
     static let creator: [AboutExternalLink] = [
-        AboutExternalLink(title: "Website", symbol: "globe", url: URL(string: "https://devviy.com")!),
+        AboutExternalLink(title: "Built by devviy.com", symbol: "globe", url: URL(string: "https://devviy.com")!),
         AboutExternalLink(
             title: "GitHub",
             symbol: "chevron.left.forwardslash.chevron.right",
@@ -161,7 +161,6 @@ struct AboutSettingsSection: View {
             }
 
             Section {
-                Text("Andriy Viychuk (@andriyvl)")
                 ForEach(AboutExternalLink.creator) { link in
                     AboutExternalLinkRow(link: link) { openLink(link) }
                 }

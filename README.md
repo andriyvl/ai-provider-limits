@@ -119,7 +119,7 @@ swift test
 
 ## Author & License
 
-Created by Andriy Viychuk ([@andriyvl](https://github.com/andriyvl)).
+Built by [devviy.com](https://devviy.com).
 
 AI Limits is licensed under the [Apache License 2.0](LICENSE).
 

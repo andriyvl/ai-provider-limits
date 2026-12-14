@@ -7,9 +7,8 @@
 ## Next
 
 - Link from AI Limits to devviy.com for SEO. Google indexes only 17 devviy.com pages, mostly because few other sites link to it; links from my own app sites are the quickest real ones (from the devviy.com SEO work, 2026-11-26).
-  - README (public repo): change "Created by Andriy Viychuk ([@andriyvl](https://github.com/andriyvl))" to also link https://devviy.com
   - GitHub repo settings: set the website field to the app page, or to https://devviy.com until there is one
-  - Name the maker as Andriy Viychuk, never Devviy as a company; link the apex https://devviy.com (www redirects), as a normal followed link (no rel=nofollow).
+  - README and the About screen now read "Built by devviy.com", linked to https://devviy.com (done on fix/about/maker-credit; the About change reaches users with the next release).
 
 ## Later
 
